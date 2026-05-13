@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gym1 — Galerie foto/video</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <a href="index — Acasă (introducere + istoric).html" class="logo">Gym<span>1</span></a>
+    <button class="hamburger" aria-label="Meniu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav>
+      <a href="index — Acasă (introducere + istoric).html">Acasă</a>
+      <a href="categorii — Categorii _ Clase.html">Categorii</a>
+      <a href="galerie — Galerie foto_video.html" class="active">Galerie</a>
+      <a href="evenimente — Evenimente & Competiții.html">Evenimente</a>
+      <a href="echipament — Echipament & Materiale.html">Echipament</a>
+      <a href="istoric — Istorie detaliată.html">Istoric</a>
+      <a href="contact — Contact (formular).html">Contact</a>
+    </nav>
+  </header>
+
+  <aside class="sidebar">
+    <div>
+      <p class="sidebar-title">Pe această pagină</p>
+      <ul id="sidebar-anchors"></ul>
+    </div>
+    <div>
+      <p class="sidebar-title">Cronologie</p>
+      <ul class="timeline">
+        <li>
+          <div class="timeline-year">1936</div>
+          <div class="timeline-text">Prima fotografie publicitară a unui culturist apare în presa americană.</div>
+        </li>
+        <li>
+          <div class="timeline-year">1975</div>
+          <div class="timeline-text">Documentarul „Pumping Iron" cu Arnold popularizează global sportul.</div>
+        </li>
+        <li>
+          <div class="timeline-year">1985</div>
+          <div class="timeline-text">Primele transmisii TV ale Mr. Olympia ajung la milioane de telespectatori.</div>
+        </li>
+        <li>
+          <div class="timeline-year">2010</div>
+          <div class="timeline-text">YouTube devine platforma principală pentru conținut de culturism.</div>
+        </li>
+        <li>
+          <div class="timeline-year">2015</div>
+          <div class="timeline-text">Instagram transformă modul în care sportivii își prezintă progresul.</div>
+        </li>
+      </ul>
+    </div>
+  </aside>
+
+  <main>
+
+    <div class="page-title">
+      <p class="page-label">CurticiGym / Galerie</p>
+      <h1>Galerie foto &amp; video</h1>
+      <div class="accent-line"></div>
+      <p>
+        Imagini din domeniu public (Wikipedia Commons) cu sportivi de legendă,
+        competiții emblematice și momente iconice din culturism. Click pe orice
+        imagine pentru a o vizualiza mărită.
+      </p>
+    </div>
+
+    <!-- SECȚIUNEA 1: Sportivi de legendă -->
+    <section>
+      <h2 id="sportivi-de-legenda">Sportivi de legendă</h2>
+      <p>
+        Acești culturiști au marcat istoria sportului, stabilind standarde de referință
+        care influențează generații întregi de atleți.
+      </p>
+
+      <div class="gallery-grid">
+
+        <!-- Eugene Sandow  -->
+        <div class="gallery-item"
+             data-src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Falk%2C_Benjamin_J._%281853-1925%29_-_Eugen_Sandow_%281867-1925%29.jpg"
+             data-caption="Eugene Sandow (1867–1925) — Tatăl Culturismului Modern.">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Falk%2C_Benjamin_J._%281853-1925%29_-_Eugen_Sandow_%281867-1925%29.jpg"
+               alt="Eugene Sandow fotografiat de Napoleon Sarony"
+               loading="lazy" />
+          <div class="caption">Eugene Sandow (1867–1925)</div>
+        </div>
+
+        <!-- Arnold Schwarzenegger 1974  -->
+        <div class="gallery-item"
+             data-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdvTbLyy2nn8_YrGawH-1EozlV5vslL4maVA&s"
+             data-caption="Arnold Schwarzenegger (1974) — 7× Mr. Olympia.">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdvTbLyy2nn8_YrGawH-1EozlV5vslL4maVA&s"
+               alt="Arnold Schwarzenegger, 1974"
+               loading="lazy" />
+          <div class="caption">Arnold Schwarzenegger — 7× Mr. Olympia</div>
+        </div>
+
+        <!-- Phil Heath 2011 -->
+        <div class="gallery-item"
+             data-src="https://i0.wp.com/www.muscleandfitness.com/wp-content/uploads/2012/10/philheath4.jpg?quality=86&strip=all"
+             data-caption="Phil Heath (2011) — 7× Mr. Olympia (2011–2017).">
+          <img src="https://i0.wp.com/www.muscleandfitness.com/wp-content/uploads/2012/10/philheath4.jpg?quality=86&strip=all"
+               alt="Phil Heath, 2011"
+               loading="lazy" />
+          <div class="caption">Phil Heath — 7× Mr. Olympia</div>
+        </div>
+
+        <!--Ronnie Coleman (2009)-->
+        <div class="gallery-item"
+             data-src="https://gymbeam.cz/blog/wp-content/uploads/2016/09/RONNIE_COLEMAN.jpg"
+             data-caption="Ronnie Coleman (2009) — 8× Mr. Olympia (1998–2005), cel mai titrat campion din istorie.">
+          <img src="https://gymbeam.cz/blog/wp-content/uploads/2016/09/RONNIE_COLEMAN.jpg"
+               alt="Ronnie Coleman, 2009"
+               loading="lazy" />
+          <div class="caption">Ronnie Coleman — 8× Mr. Olympia</div>
+        </div>
+
+        <!-- Dorian Yates  -->
+        <div class="gallery-item"
+             data-src="https://i.namu.wiki/i/cDxOOEMBBqmaX2TxPu2uvG9pU4GZmZJ61roWTew5rnhj0efQz9vzQhpp55P5g-TIpMv38dXpfU_tEy2tROMWuQ.webp"
+             data-caption="Dorian Yates — 6× Mr. Olympia (1992–1997), supranumit „The Shadow". ">
+          <img src="https://i.namu.wiki/i/cDxOOEMBBqmaX2TxPu2uvG9pU4GZmZJ61roWTew5rnhj0efQz9vzQhpp55P5g-TIpMv38dXpfU_tEy2tROMWuQ.webp"
+               alt="Dorian Yates"
+               loading="lazy" />
+          <div class="caption">Dorian Yates — 6× Mr. Olympia</div>
+        </div>
+
+        <!-- Lee Haney 2017  -->
+        <div class="gallery-item"
+             data-src="https://i.redd.it/5a5dnwg1e4x11.jpg"
+             data-caption="Lee Haney (2017) — 8× Mr. Olympia (1984–1991), cunoscut pentru motto-ul „Stimulate, don't annihilate">
+          <img src="https://i.redd.it/5a5dnwg1e4x11.jpg"
+               alt="Lee Haney, 2017"
+               loading="lazy" />
+          <div class="caption">Lee Haney — 8× Mr. Olympia</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECȚIUNEA 2: Competiții & Scene -->
+    <section>
+      <h2 id="competitii-scene">Competiții &amp; scene istorice</h2>
+      <p>
+        Imagini reprezentative din competițiile care au definit culturismul la nivel global.
+      </p>
+
+      <div class="gallery-grid">
+
+        <!-- Markus Rühl  -->
+        <div class="gallery-item"
+             data-src="https://www.greatestphysiques.com/wp-content/uploads/2017/11/Markus-Ruhl.03.jpg"
+             data-caption="Markus Rühl la Night of Champions 2004 — una din cele mai mari mase musculare din istoria culturismului">
+          <img src="https://www.greatestphysiques.com/wp-content/uploads/2017/11/Markus-Ruhl.03.jpg"
+               alt="Markus Rühl, Night of Champions 2004"
+               loading="lazy" />
+          <div class="caption">Markus Rühl — Night of Champions 2004</div>
+        </div>
+
+        <!-- Flex Wheeler —  -->
+        <div class="gallery-item"
+             data-src="https://generationiron.com/wp-content/uploads/2021/03/Screenshot_2021-03-18-IFBB-LEGEND-FLEX-WHEELER-officialflexwheeler-%E2%80%A2-Instagram-photos-and-videos.png"
+             data-caption="Flex Wheeler — câștigător al Arnold Classic de 4 ori. Arnold Schwarzenegger l-a descris drept unul din cei mai buni culturiști pe care i-a văzut">
+          <img src="https://generationiron.com/wp-content/uploads/2021/03/Screenshot_2021-03-18-IFBB-LEGEND-FLEX-WHEELER-officialflexwheeler-%E2%80%A2-Instagram-photos-and-videos.png"
+               alt="Flex Wheeler"
+               loading="lazy" />
+          <div class="caption">Flex Wheeler — 4× Arnold Classic</div>
+        </div>
+
+        <!-- Jay Cutler  -->
+        <div class="gallery-item"
+             data-src="https://fitnessvolt.com/wp-content/uploads/2023/06/Jay-Cutlers-Quad-Stomp-Pose.jpeg"
+             data-caption="Jay Cutler (2009) — 4× Mr. Olympia (2006–2007, 2009–2010). A bătut Ronnie Coleman după 5 ani de încercări">
+          <img src="https://fitnessvolt.com/wp-content/uploads/2023/06/Jay-Cutlers-Quad-Stomp-Pose.jpeg"
+               alt="Jay Cutler, 2009"
+               loading="lazy" />
+          <div class="caption">Jay Cutler — 4× Mr. Olympia</div>
+        </div>
+
+        <!-- Franco Columbu  -->
+        <div class="gallery-item"
+             data-src="https://static.wikia.nocookie.net/terminator/images/c/c0/FrancoColumbu2.jpg/revision/latest?cb=20090103235433"
+             data-caption="Franco Columbu (2009) — 2× Mr. Olympia (1976, 1981), cel mai bun prieten al lui Arnold Schwarzenegger și partener de antrenament">
+          <img src="https://static.wikia.nocookie.net/terminator/images/c/c0/FrancoColumbu2.jpg/revision/latest?cb=20090103235433"
+               alt="Franco Columbu, 2009"
+               loading="lazy" />
+          <div class="caption">Franco Columbu — 2× Mr. Olympia</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECȚIUNEA 3: Antrenamente -->
+    <section>
+      <h2 id="antrenamente-sala">Antrenamente &amp; echipament</h2>
+      <p>
+        Imagini din sala de forță care ilustrează exercițiile fundamentale ale culturismului.
+      </p>
+
+      <div class="gallery-grid">
+
+        <!-- Curl cu bara  -->
+        <div class="gallery-item"
+             data-src="https://api.smartworkout.app/asset/image/7d4406c7-4704-4210-ad09-425f8985c366"
+             data-caption="Curl cu bara — exercițiu fundamental pentru dezvoltarea bicepsului">
+          <img src="https://api.smartworkout.app/asset/image/7d4406c7-4704-4210-ad09-425f8985c366"
+               alt="Curl cu bara pentru biceps"
+               loading="lazy" />
+          <div class="caption">Curl cu bara — antrenament biceps</div>
+        </div>
+
+        <!-- Bench press  -->
+        <div class="gallery-item"
+             data-src="https://api.smartworkout.app/asset/image/ea77871d-aa34-42ff-ada6-6f247e8f4413"
+             data-caption="Press pe bancă plată — exercițiul de bază pentru dezvoltarea mușchilor pectorali">
+          <img src="https://api.smartworkout.app/asset/image/ea77871d-aa34-42ff-ada6-6f247e8f4413"
+               alt="Press pe bancă plată"
+               loading="lazy" />
+          <div class="caption">Bench press — antrenament piept</div>
+        </div>
+
+        <!-- Deadlift / barbell  -->
+        <div class="gallery-item"
+             data-src="https://api.smartworkout.app/asset/image/637085f3-fe97-47d3-a004-d051e2452459"
+             data-caption="Sală de forță cu rack de squat și gantere — echipament esențial pentru orice culturist">
+          <img src="https://api.smartworkout.app/asset/image/637085f3-fe97-47d3-a004-d051e2452459"
+               alt="Sală de forță cu rack și gantere"
+               loading="lazy" />
+          <div class="caption">Echipament sală — rack &amp; gantere</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECȚIUNEA 4: Documentare recomandate -->
+    <section>
+      <h2 id="documentare-recomandate">Documentare recomandate</h2>
+      <p>
+        Filmele de mai jos sunt esențiale pentru înțelegerea culturismului ca sport,
+        cultură și stil de viață.
+      </p>
+      <div class="card-grid">
+        <div class="card">
+          <span class="badge">Documentar</span>
+          <h3>Pumping Iron (1977)</h3>
+          <p>Cel mai influent documentar de culturism din toate timpurile. Îl urmărește pe Arnold Schwarzenegger în pregătirea pentru Mr. Olympia 1975. A transformat sportul într-un fenomen cultural global.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Documentar</span>
+          <h3>Generation Iron (2013)</h3>
+          <p>Explorează era modernă a culturismului profesionist, cu accent pe Phil Heath și rivalii săi pentru titlul Mr. Olympia 2012.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Film biografic</span>
+          <h3>Bigger (2018)</h3>
+          <p>Povestea fraților Weider — fondatorii IFBB — și modul în care au construit imperiul culturismului modern în SUA postbelică.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Documentar</span>
+          <h3>Ronnie Coleman: The King (2018)</h3>
+          <p>Povestea celui mai titrat campion Mr. Olympia din istorie, luptele cu rănile și sacrificiile pentru a fi cel mai mare culturist al lumii.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notă surse -->
+    
+      <p>
+        <strong
+      </p>
+    </div>
+
+  </main>
+
+  <!-- Lightbox overlay -->
+  <div class="lightbox-overlay" id="lightbox-overlay">
+    <button class="lightbox-close" id="lightbox-close">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="Imagine mărită" />
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <footer>
+    <span class="footer-logo">Gym<span>1</span></span>
+    <span>&copy; 2025 Varga Edmund — Atestat Informatică, Clasa a XII-a</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
